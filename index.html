@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Try & Catch Example</title>
+</head>
+
+<body>
+
+    <button onclick="showError()">Click Me</button>
+    <p class="tete"></p>
+
+    <script>
+        function showError() {
+            try {
+
+                addalert("This is a test alert.");
+
+            } catch (error) {
+                document.getElementsByClassName("tete")[0].innerHTML = "An error occurred: " + error.message;
+            }
+        }
+    </script>
+
+</body>
+
+</html>
